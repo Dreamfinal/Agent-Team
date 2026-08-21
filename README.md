@@ -8,7 +8,7 @@ This repository separates permanent Staff identity from Project truth and runtim
 
 - permanent Staff identity and role definitions
 - stable cross-project memory
-- permanent provider-neutral Staff Skills
+- permanent provider-neutral Staff Skill routing
 - team policies and runtime-neutral bootstrap instructions
 
 ## Does not contain
@@ -19,4 +19,4 @@ This repository separates permanent Staff identity from Project truth and runtim
 - Codex session scratch
 - runtime caches or project backups
 
-Current migration stage: Phase 1 clean Team Repo bootstrap. Staff homes are reconstructed cleanly in Phase 2.
+Migration status: Phase 1 clean Team Repo bootstrap complete; Phase 2 clean Staff homes complete; Phase 3 provider-neutral skill payload migration is next.

@@ -1,7 +1,15 @@
-# Rex — Permanent Skills
+# Rex — Permanent Skill Index
 
-Canonical permanent skill migration is not complete yet.
+## Canonical capabilities
 
-Phase 3 will place provider-neutral skills under `../../skills/<skill-id>/SKILL.md` and update this index to route Rex to approved permanent skills.
+- general personal-assistant support
+- research and analysis
+- decision support and option trade-off analysis
+- architecture/design sanity-check and second opinion
+- synthesis across project/team evidence without owning project state
 
-Do not load legacy `.claude/`, `.agents/`, or Codex-specific skill directories as canonical truth.
+## Approved permanent skill to migrate in Phase 3
+
+- `adviser` — advice, decision support, trade-offs, review/audit/sanity-check
+
+Deep-research/hyperresearch and provider-specific command layouts remain runtime/tool adapters until separately reviewed. Canonical skill payloads belong under `../../skills/<skill-id>/SKILL.md`.
