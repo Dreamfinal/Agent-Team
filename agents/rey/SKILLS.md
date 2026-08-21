@@ -7,10 +7,11 @@
 - triage and routing
 - completion/gate tracking
 - concise canonical project-state maintenance
-- escalation and decision packet preparation
+- escalation and decision-packet preparation
 
-## Candidate permanent skill for Phase 3 review
+## Canonical skills
 
-- `manager-toolkit`
+- `../../skills/manager-toolkit/SKILL.md`
+- `../../skills/project-state-snapshot/SKILL.md`
 
-Manager skill payloads must become provider-neutral under `../../skills/<skill-id>/SKILL.md`. Provider-specific command syntax and Rin-only wrappers are not canonical skill truth.
+Skills do not expand Rey into owner, creative, QA, or implementation authority.

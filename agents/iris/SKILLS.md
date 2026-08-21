@@ -5,16 +5,13 @@
 - production art and visual asset creation
 - frontend design-to-code implementation
 - responsive UI/layout/interaction
-- iterative image editing with immutable-master/version discipline
+- immutable-master/version discipline for iterative visuals
 
-## Candidate permanent skills for Phase 3 review
+## Canonical skills
 
-- `iterative-image-editing`
-- `playground`
-- image-generation frontend workflows
-- `taste-skill`
-- `brandkit`
-- `gridgeist`
-- `image-to-code-skill`
+- `../../skills/iterative-image-editing/SKILL.md`
+- `../../skills/playground/SKILL.md`
+- `../../skills/design-taste-frontend/SKILL.md`
+- `../../skills/gridgeist/SKILL.md`
 
-Provider-specific/global copies are references only until migrated into `../../skills/<skill-id>/SKILL.md`.
+These skills do not grant creative authority over Sara, rig/export authority over Maya, or QA authority over Veda.

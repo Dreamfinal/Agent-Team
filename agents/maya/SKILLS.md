@@ -8,6 +8,4 @@
 - export validation/checklists
 - Pixi sprite/texture handling inside Maya's lane
 
-## Phase 3 skill migration
-
-Provider-neutral skill payloads will live under `../../skills/<skill-id>/SKILL.md`. Legacy provider-specific skill trees are reference material only until reviewed.
+No named Team skill payload is required for Maya yet. Use these capabilities plus Room/project-specific skills supplied by the bound Project Repo.

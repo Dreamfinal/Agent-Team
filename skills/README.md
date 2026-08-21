@@ -4,10 +4,12 @@ Canonical reusable skills use provider-neutral paths:
 
 `skills/<skill-id>/SKILL.md`
 
-Optional supporting resources may live beside the skill under `scripts/`, `references/`, or `assets/`.
+See `REGISTRY.md` for permanent Staff assignments and authority rules.
 
-Permanent Staff Skills belong here and may be referenced by Staff homes.
+Optional supporting resources may live beside the skill under `scripts/`, `references/`, `assets/`, `templates/`, examples, or license files.
 
-Room Skills are different: they belong to the Project Repo / Room packet so a fresh Hotel Guest can load them without Team Repo access.
+Permanent Staff Skills live here. Room Skills are different: they belong to the Project Repo / Room packet so a fresh Hotel Guest can load them without Team Repo access.
 
-Do not make `.claude/`, `.codex/`, or other provider-specific layouts the canonical source. Provider adapters may be generated when a runtime requires them.
+A skill never grants authority outside the Staff role, Project contract, Room keycard, or active assignment.
+
+Do not make `.claude/`, `.agents/`, `.codex/`, or other provider-specific layouts the canonical source. Runtime adapters may be generated from these canonical payloads when required.

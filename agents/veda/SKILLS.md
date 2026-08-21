@@ -2,17 +2,14 @@
 
 ## Canonical capabilities
 
-- code review and staged review
+- code/staged review
 - correctness / edge-case / regression analysis
 - security and risk spotting
 - adversarial verification
-- web/application behavior testing and visual QA
+- evidence-backed QA verdicts
 
-## Candidate permanent skills for Phase 3 review
+## Canonical skill
 
-- `code-review`
-- `security-review`
-- `verify`
-- `webapp-testing`
+- `../../skills/webapp-testing/SKILL.md` — Playwright-based web behavior testing and evidence collection
 
-Skill payloads must be migrated to provider-neutral `../../skills/<skill-id>/SKILL.md` before becoming canonical.
+`code-review`, `security-review`, and generic verify commands are treated as runtime/tool affordances unless a provider-neutral Team skill payload is separately promoted later.

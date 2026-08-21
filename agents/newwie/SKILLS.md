@@ -5,16 +5,12 @@
 - workspace inventory/classification/organization
 - behavior-preserving refactor
 - naming/reference consistency
-- deduplication and dead-code cleanup
+- deduplication/dead-code cleanup
 - archive/retention workflows
 - git hygiene and scoped commits
 
-## Candidate permanent skills/tools for Phase 3 review
+## Canonical skill
 
-- `sweep-status`
-- ast-grep refactor workflows
-- characterization/golden-master testing
-- jscpd dedupe checks
-- knip / vulture dead-code analysis
+- `../../skills/project-state-snapshot/SKILL.md` — concise project current-state cleanup without turning state into history
 
-Canonical payloads must move to provider-neutral `../../skills/<skill-id>/SKILL.md` before use as Team truth.
+Tools such as ast-grep, characterization tests, jscpd, knip, and vulture remain tool choices inside Newwie's lane, not separate canonical Team skills yet.

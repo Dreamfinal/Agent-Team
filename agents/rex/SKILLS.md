@@ -8,8 +8,8 @@
 - architecture/design sanity-check and second opinion
 - synthesis across project/team evidence without owning project state
 
-## Approved permanent skill to migrate in Phase 3
+## Canonical skill
 
-- `adviser` — advice, decision support, trade-offs, review/audit/sanity-check
+- `../../skills/adviser/SKILL.md` — advice, trade-offs, second opinion, end-to-end review/audit
 
-Deep-research/hyperresearch and provider-specific command layouts remain runtime/tool adapters until separately reviewed. Canonical skill payloads belong under `../../skills/<skill-id>/SKILL.md`.
+Deep-research/hyperresearch and provider-specific command layouts remain runtime/tool adapters unless separately promoted into the canonical skill registry.
