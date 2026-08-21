@@ -1,11 +1,11 @@
 ---
 name: project-state-snapshot
-description: Keep a Project Repo's current-state file concise and reconstructable instead of allowing it to become a transcript or changelog. Use when CURRENT_STATE.md or an explicitly equivalent project status snapshot has grown stale, repetitive, or history-heavy.
+description: Keep a Project Repo's `CURRENT_STATE.md` concise and reconstructable instead of allowing it to become a transcript or changelog.
 ---
 
 # Project State Snapshot
 
-A current-state file is a compact reconstruction point, not a diary.
+`CURRENT_STATE.md` is a compact reconstruction point, not a diary.
 
 ## Preserve
 
@@ -25,4 +25,6 @@ A current-state file is a compact reconstruction point, not a diary.
 5. Keep project-specific evidence in the Project Repo. Do not move project state into Team memory.
 6. Do not commit/push unless the active repo policy or owner instruction authorizes it.
 
-For legacy projects that still use `STATUS.md` as their explicit canonical current-state file, apply the same snapshot semantics without renaming the file unless migration of that project is separately approved.
+## Naming rule
+
+New and migrated projects use root `CURRENT_STATE.md` as the sole current-state/resume file. During migration, update live references/scripts/manifests before retiring the legacy filename; historical records may keep literal old-name mentions only when describing past behavior.
