@@ -17,22 +17,27 @@ Optional machine/reconstruction files may exist, but they must not replace these
 
 Project state belongs to the bound Project Repo, never Team memory, Rin mailbox history, chat transcripts, or provider runtime state.
 
+Project name/alias → repository resolution is routing metadata owned by `PROJECT_BINDINGS.md`; it does not replace project truth.
+
 ## `/p <project>` — load
 
-1. Resolve the requested Project Repo; do not assume a legacy `AI_Project/Project` path.
-2. Read project `AGENTS.md` if present.
-3. Read `CURRENT_STATE.md` completely.
-4. Read `DECISION_LOG.md` active decisions only unless history is required.
-5. Read `DESIGN_SPEC.md` and `ROADMAP.md` as needed for the current assignment.
-6. Read only files explicitly named by the current state/resume point or current assignment.
-7. Bind this Project Repo as the active project for the session.
-8. Report current state, active work, blockers/gates, next action, and binding decisions.
-9. Loading alone performs no implementation or project-state mutation.
+1. Resolve the requested name/alias through `PROJECT_BINDINGS.md`; do not assume or fall back to legacy `AI_Project/Project` as canonical state.
+2. Respect owner classification: ACTIVE may bind normally; PAUSED binds only on explicit owner request and does not imply resume; DEAD is not rebuilt/used unless the owner changes its classification.
+3. Resolve/fetch the authorized standalone Project Repo declared by the binding.
+4. Read project `AGENTS.md` if present.
+5. Read `CURRENT_STATE.md` completely.
+6. Read `DECISION_LOG.md` active decisions only unless history is required.
+7. Read `DESIGN_SPEC.md` and `ROADMAP.md` as needed for the current assignment.
+8. Read only files explicitly named by current state/resume point or current assignment.
+9. Bind this exact Project Repo as the active project for the session.
+10. Report current state, active work, blockers/gates, next action, and binding decisions.
+11. Loading alone performs no implementation or project-state mutation.
 
 Do not scan the entire repository by default.
+
 ## `/s [project]` — save
 
-1. Use the active bound Project Repo, or resolve the explicitly supplied project.
+1. Use the active bound Project Repo, or resolve the explicitly supplied project through `PROJECT_BINDINGS.md`.
 2. Re-read current source files, test/build evidence, `CURRENT_STATE.md`, and active decisions before writing.
 3. Update `CURRENT_STATE.md` only with verified current truth; replace the snapshot instead of appending a diary.
 4. Update `DECISION_LOG.md` only when a durable decision was added, changed, or superseded.
