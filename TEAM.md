@@ -2,9 +2,9 @@
 
 Canonical staff roster for the clean Team Repo.
 
-| Staff ID | Name | Phase 2 state |
+| Staff ID | Name | Migration state |
 |---|---|---|
-| `rex` | Rex | PENDING CLEAN REBUILD |
+| `rex` | Rex | SEED IDENTITY READY; Phase 2 memory/role review pending |
 | `sara` | Sara | PENDING CLEAN REBUILD |
 | `nova` | Nova | PENDING CLEAN REBUILD |
 | `iris` | Iris | PENDING CLEAN REBUILD |
@@ -14,6 +14,6 @@ Canonical staff roster for the clean Team Repo.
 | `rey` | Rey | PENDING CLEAN REBUILD |
 | `newwie` | Newwie | PENDING CLEAN REBUILD |
 
-Roles, authority boundaries, permanent memory, and permanent skills are not guessed here. They will be reconstructed in Phase 2 from approved canonical legacy information.
+Roles, authority boundaries, permanent memory, and permanent skills are not guessed. They are reconstructed only from approved canonical information.
 
 Temporary Codex helpers and Hotel Guests are not permanent Staff and do not belong in this roster.
