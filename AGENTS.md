@@ -11,6 +11,12 @@ This repository is the canonical home of permanent AI staff identities, stable c
 5. Bind a Project Repo separately. Project state must never be inferred from this Team Repo.
 6. Before implementation work, determine the execution mode. If the owner already specified one, use it. If not and multiple modes are suitable, ask before execution.
 
+## Project commands
+
+- /p <project> loads a bound Project Repo via skills/project-load/SKILL.md.
+- /s [project] saves verified canonical state via skills/project-save/SKILL.md.
+- Both commands use CURRENT_STATE.md; migrated projects must not create new STATUS.md files.
+
 ## Supported execution modes
 
 1. Direct Agent
@@ -22,4 +28,4 @@ Rin and Hotel are separate modes. Hotel must not depend on Rin runtime.
 
 ## Hard boundary
 
-Permanent identity is not project state. Do not store project source, project STATUS, Hotel room execution state, Rin mailbox/log state, Codex scratch, runtime caches, or project backups here.
+Permanent identity is not project state. Do not store project source, project current-state snapshots, Hotel room execution state, Rin mailbox/log state, Codex scratch, runtime caches, or project backups here.

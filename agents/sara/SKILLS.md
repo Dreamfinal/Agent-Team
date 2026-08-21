@@ -10,6 +10,9 @@
 
 ## Canonical skills
 
+- ../../skills/project-load/SKILL.md (/p)
+- ../../skills/project-save/SKILL.md (/s)
+
 - `../../skills/iterative-image-editing/SKILL.md`
 - `../../skills/playground/SKILL.md`
 - `../../skills/design-taste-frontend/SKILL.md`
