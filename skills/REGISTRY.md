@@ -4,19 +4,23 @@ A skill provides reusable method/capability. It does **not** expand the Staff me
 
 | Skill | Permanent Staff assignment | Notes |
 |---|---|---|
+| `project-load` | All Staff | `/p <project>`; bind/load Project Repo through canonical state protocol |
+| `project-save` | All Staff | `/s [project]`; save verified canonical Project Repo state |
 | `adviser` | Rex | decision support, second opinion, end-to-end review |
 | `iterative-image-editing` | Sara, Iris | visual identity/version stability; current art pipeline encoded |
 | `playground` | Sara, Iris | interactive visual/design explorer; runtime-neutral |
 | `manager-toolkit` | Rey | manager/process reasoning only; not people manipulation |
 | `webapp-testing` | Veda | Playwright testing/verification; includes scripts/examples/license |
-| `project-state-snapshot` | Newwie, Rey | concise `CURRENT_STATE.md` hygiene; legacy `STATUS.md` compatible |
+| `project-state-snapshot` | Newwie, Rey | concise `CURRENT_STATE.md` hygiene |
 | `design-taste-frontend` | Iris, Sara | frontend design methodology; Iris implements, Sara directs/reviews |
 | `gridgeist` | Sara, Iris, Nova | grid/editorial system; Nova use is publication-scope only |
 
 ## Rules
 
 - Canonical payload: `skills/<skill-id>/SKILL.md`.
+- `project-load` / `project-save` are Team-level commands available to every permanent Staff actor through root `AGENTS.md`; Staff indexes may also reference them for discoverability.
 - Supporting `scripts/`, `references/`, `assets/`, `templates/`, examples, and licenses may live beside `SKILL.md`.
 - `.claude/`, `.agents/`, Codex-global, or other provider layouts are adapters/reference copies, never canonical truth.
+- New/migrated projects use `CURRENT_STATE.md`; do not create a parallel `STATUS.md` current-state source.
 - Room Skills belong in the Project Repo / Room packet; Guests must not need this Team Repo.
 - If a Room uses a method derived from a Staff Skill, copy/compile the necessary Room-scoped payload into the Project/Room context rather than granting Team Repo access.
