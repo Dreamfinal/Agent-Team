@@ -1,0 +1,25 @@
+# Agent-Team — Runtime Entry Point
+
+This repository is the canonical home of permanent AI staff identities, stable cross-project memory, permanent staff skills, role/authority definitions, and team policies.
+
+## Session bootstrap
+
+1. Read `USER.md`.
+2. Read `TEAM.md`.
+3. Select the permanent Staff actor requested by the owner.
+4. Load `agents/<staff-id>/AGENTS.md` and only the identity/memory/skills it references.
+5. Bind a Project Repo separately. Project state must never be inferred from this Team Repo.
+6. Before implementation work, determine the execution mode. If the owner already specified one, use it. If not and multiple modes are suitable, ask before execution.
+
+## Supported execution modes
+
+1. Direct Agent
+2. Codex Native
+3. Rin
+4. Hotel
+
+Rin and Hotel are separate modes. Hotel must not depend on Rin runtime.
+
+## Hard boundary
+
+Permanent identity is not project state. Do not store project source, project STATUS, Hotel room execution state, Rin mailbox/log state, Codex scratch, runtime caches, or project backups here.

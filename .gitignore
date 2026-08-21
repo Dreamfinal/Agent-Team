@@ -1,0 +1,12 @@
+# Runtime/local state
+.serena/
+.pytest_cache/
+__pycache__/
+*.pyc
+*.log
+.tmp/
+tmp/
+
+# OS/editor noise
+.DS_Store
+Thumbs.db
