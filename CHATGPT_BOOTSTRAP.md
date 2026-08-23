@@ -1,35 +1,45 @@
 # ChatGPT Project Bootstrap
 
-For strict isolation in คุณTop's architecture, bind a ChatGPT Project to **one permanent Staff actor + one code Project Repo**. Create only the pairs that are actually used.
+For คุณTop's architecture, bind each persistent ChatGPT Project to **one code Project Repo only**. The Project is identity-neutral by default.
 
-Examples: `s002 · Sara`, `s002 · Dex`, `wm · Veda`. Keep the existing Rex Project as Rex-only.
+Examples: `s002`, `wm`, `Dragoon-TH`, `MiroFish-lab`. Keep the existing `Rex` Project as a special Rex-only environment.
 
-## Why this boundary
+## Core rule: Project-first, Staff-optional
 
-ChatGPT Project instructions apply to every chat in the Project, and Project memory may reference other chats in that same Project. Therefore a Team-wide or code-project-only ChatGPT Project can mix Staff context across chats. A Staff×Project boundary keeps both identity and project context isolated.
+A new chat starts in `BASE_MODEL` mode unless the **current chat** explicitly requests `/a <staff>` (or equivalent natural language). In `BASE_MODEL`, do not load any permanent Staff `SOUL.md`, `MEMORY.md`, or `SKILLS.md`.
+
+The code Project remains bound independently. Load Project truth from its canonical Repo (`AGENTS.md`, `CURRENT_STATE.md`, and task-relevant files) whether or not a Staff actor is selected. Project role/authority rules still apply: if the requested task explicitly requires a named Staff authority, `BASE_MODEL` must not bypass that gate; select that Staff with `/a` before doing the gated work.
+
+## Optional Staff overlay
+
+When `/a <staff>` is requested:
+
+1. resolve canonical Agent-Team;
+2. execute `skills/staff-load/SKILL.md`;
+3. load only that Staff bootstrap and referenced identity/memory/skills;
+4. keep the same code Project bound;
+5. treat the Staff identity as a **chat-local overlay**, not Project state.
+
+A Staff overlay cannot be physically unloaded from an existing ChatGPT context. To return to a truly clean `BASE_MODEL`, start a New chat in the same code Project.
+
+## Project memory rule
+
+ChatGPT Project memory may reference other chats in the same code Project. Those chats are project history only. Never infer the active Staff actor from Project memory or a previous chat. Every New chat is `BASE_MODEL` unless the current chat explicitly selects Staff.
+
+If strict no-cross-chat context is required for a sensitive one-off task, use a fresh isolated ChatGPT Project or a non-Project chat instead of relying on Project memory.
 
 ## Project instructions contract
 
-Each ChatGPT Project must declare exactly:
+Each normal code ChatGPT Project declares only:
 
-- `BOUND_STAFF`: one canonical Staff from `TEAM.md`;
-- `BOUND_PROJECT`: one canonical Project from `policies/PROJECT_BINDINGS.md`.
+- `BOUND_PROJECT`: one canonical Project from `policies/PROJECT_BINDINGS.md`;
+- canonical Agent-Team location/resolution method;
+- `DEFAULT_ACTOR: BASE_MODEL`;
+- `/a <staff>` as the optional Staff overlay command;
+- Direct execution as default unless the owner explicitly selects Codex Native, Rin, or Hotel.
 
-At the start of each chat:
+Do **not** bind a permanent Staff in Project instructions for normal code Projects.
 
-1. Resolve canonical Agent-Team through the authorized local checkout.
-2. Load `skills/staff-load/SKILL.md` for `BOUND_STAFF`, then load only that Staff's referenced identity/memory/skills.
-3. Resolve and load `BOUND_PROJECT` through `skills/project-load/SKILL.md`, including the Project Repo's `AGENTS.md` and `CURRENT_STATE.md`.
-4. Do not preload or switch to another permanent Staff in the same ChatGPT Project.
-5. Do not bind another code Project in the same ChatGPT Project.
-6. Direct Agent is the default execution mode unless the owner explicitly selects Codex Native, Rin, or Hotel.
+## Rex exception
 
-## Memory setting
-
-Use **Project-only memory** when available for these pair Projects. This keeps project chats from referencing conversations outside that Project. Canonical Staff and Project truth still comes from Agent-Team and the bound Project Repo, not ChatGPT memory.
-
-## Clean changes
-
-To change Staff while keeping the same code Project, open the corresponding other ChatGPT Project (for example `s002 · Sara` -> `s002 · Dex`). To change code Project, open a Project bound to that other repo. Do not use `/a` or `/p` as a clean identity/project reset inside a bound ChatGPT Project.
-
-`/a <staff>` remains canonical for project-first runtimes such as Codex and for explicitly neutral sessions that do not rely on ChatGPT Project memory.
+The existing `Rex` ChatGPT Project is intentionally Rex-only because its Project instructions preload Rex identity. Use it only when Rex is desired. For ordinary code work, use the code Project directly and stay `BASE_MODEL` unless `/a` is requested.

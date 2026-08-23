@@ -2,13 +2,13 @@
 
 Before implementation work, determine the execution mode.
 
-The owner's default is **1. Direct Agent**. Use it unless the owner explicitly selects Codex Native, Rin, or Hotel for the task. A mode change affects execution transport, not Staff identity or Project binding.
+The owner's default is **1. Direct Agent**. Here `Agent` means the current direct actor: by default this may be `BASE_MODEL` with no permanent Staff context; `/a <staff>` optionally overlays a permanent Staff identity. Use Mode 1 unless the owner explicitly selects Codex Native, Rin, or Hotel. A mode change affects execution transport, not Project binding and does not require Staff selection.
 
 Project binding is independent from mode: resolve the selected project through `PROJECT_BINDINGS.md`, then load project truth through `PROJECT_STATE_PROTOCOL.md`.
 
 ## 1. Direct Agent
 
-Permanent Staff works directly with the owner. Best for interactive, small, or tightly coupled work.
+The current actor works directly with the owner. The actor defaults to `BASE_MODEL` unless the owner requests `/a <staff>`; permanent Staff SOUL/MEMORY/SKILLS are therefore not baseline context. Best for interactive, small, or tightly coupled work.
 
 ## 2. Codex Native
 

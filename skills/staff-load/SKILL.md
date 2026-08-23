@@ -5,7 +5,7 @@ description: Bind a permanent Staff identity to the current session without chan
 
 # Staff Load
 
-`/a <staff>` selects **who is acting**. It does not select a project and must not change the current working repository.
+`/a <staff>` is an **optional Staff overlay** that selects who is acting. It does not select a project and must not change the current working repository. If `/a` has not been requested in the current session/chat, remain `BASE_MODEL` and do not load any permanent Staff SOUL/MEMORY/SKILLS.
 
 1. Resolve `<staff>` case-insensitively against `../../TEAM.md`. Canonical IDs are: `rex`, `sara`, `iris`, `rey`, `dex`, `maya`, `veda`, `newwie`, `nova`.
 2. Read `../../AGENTS.md`, `../../USER.md`, and `../../TEAM.md` from the canonical Agent-Team Repo.
@@ -29,7 +29,9 @@ After resolving it, execute this skill while keeping the Project Repo as the wor
 
 ## Examples
 
-- `/a dex` — bind Dex; keep the current Project.
-- `/a sara` then `/p s002` — bind Sara, then load S002.
-- `/p wm` then `/a veda` — keep WM bound and switch the acting Staff to Veda.
+- No `/a` — keep the current Project and work as `BASE_MODEL`; load no Staff identity/skills.
+- `/a dex` — overlay Dex; keep the current Project.
+- `/a sara` then `/p s002` — overlay Sara, then load S002.
+- `/p wm` then `/a veda` — keep WM bound and overlay Veda.
 - `/a dex /p s002` — when both commands arrive together, apply Staff binding and Project binding independently, then perform the requested work.
+- In ChatGPT, to go from a Staff-loaded chat back to clean `BASE_MODEL`, start a New chat; do not simulate an unload.
