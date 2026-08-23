@@ -21,7 +21,7 @@ A missing/ambiguous binding is a routing question, not permission to guess a rep
 |---|---|---|---|---|
 | `s002` | `S002` | ACTIVE | `Dreamfinal/s002` | `Documents/Projects/s002` |
 | `wm` | `Wildermyth`, `wildermyth_mod_thai` | ACTIVE | `Dreamfinal/wildermyth_mod_thai` | `Documents/Projects/wm` |
-| `Dragoon-TH` | `dragoon-th`, `Dragoon TH` | ACTIVE | `Dreamfinal/Dragoon-TH` *(migration pending until repo is created)* | `Documents/Projects/Dragoon-TH` |
+| `Dragoon-TH` | `dragoon-th`, `Dragoon TH` | ACTIVE | `Dreamfinal/Dragoon-TH` | `Documents/Projects/Dragoon-TH` |
 | `MiroFish-lab` | `mirofish`, `MiroFish` | ACTIVE | `Dreamfinal/MiroFish-lab` *(migration pending until private fork is created)* | `Documents/Projects/MiroFish-lab` |
 
 ## Paused projects
