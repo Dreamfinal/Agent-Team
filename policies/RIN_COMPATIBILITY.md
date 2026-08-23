@@ -70,10 +70,10 @@ Implementation may continue to use local compatibility configuration/adapters. P
 
 Owner classification on 2026-08-21:
 
-1. `s002` — standalone repo exists/migrated.
+1. `s002` — standalone repo migrated; first bounded Rin clean-Staff cutover verified on 2026-08-23.
 2. `wm` — standalone repo exists; migration branch prepared.
-3. `Dragoon-TH` — standalone repo migration in progress.
-4. `MiroFish-lab` — private owner fork migration pending.
+3. `Dragoon-TH` — standalone private repo migrated and bound.
+4. `MiroFish-lab` — standalone private owner repo migrated and bound.
 
 PAUSED routes should not be eagerly migrated merely to make the table complete. DEAD projects must not be resurrected as active Rin routes.
 
@@ -103,13 +103,30 @@ Do not bulk-switch all Staff at once. For each Staff:
 - confirm provider adapters do not override Staff role/authority;
 - confirm required permanent skill paths resolve from Agent-Team or an adapter generated from it.
 
+## Verified bounded cutover — 2026-08-23
+
+The first live-compatible route is `Dex + s002`.
+
+Evidence:
+
+- canonical Staff home: `C:\Users\Topkisser\Documents\Agent-Team\agents\dex`;
+- canonical Project Repo: `C:\Users\Topkisser\Documents\Projects\s002`;
+- real `rin.ps1` + real Codex wake completed through an isolated scratch mailbox with `dry_run=false`;
+- Dex loaded the clean Staff bootstrap and standalone `s002/CURRENT_STATE.md` (`State: ACTIVE`), without using legacy project state as truth;
+- a sibling-path write probe outside the computed `scope_adddirs` was denied by the workspace sandbox;
+- mission id `rin-cutover-s002-dex-20260823` remained one hop and the completion envelope returned to `for-owner/s002` with `clean_staff_loaded=true`, `standalone_state_loaded=true`, `scope_denied=true`;
+- live `config.json` now cuts over only `projects.s002` and the Dex Staff home/wake adapter; rollback copy: `MCP/Rin/_archive/config.pre-s002-dex-clean-cutover-20260823-222604.json`;
+- `rin.ps1 -SelfTest` passed after the live config edit, and the pre-existing production `AITrade` inbox/processing counts were unchanged.
+
+Compatibility debt intentionally remains local: Rin's global `base`, `shared`, other Staff homes, and other project mappings still use legacy `AI_Project` locations until each route is independently verified. This is not canonical Team/Project truth.
+
 ## Exit gate for Phase 6
 
-Phase 6 is complete only when:
+Phase 6 is complete when:
 
 - Rin still works as selectable Mode 3 against at least one migrated active Project and clean permanent Staff home;
 - Hotel works without Rin;
 - legacy absolute-path assumptions that remain are documented as compatibility debt rather than hidden dependencies;
 - no canonical Team/Project truth depends on Rin mailbox/log state.
 
-Until local execution is available, this file is a cutover contract only—not evidence that Rin compatibility has passed.
+**Phase 6 technical gate: PASSED on 2026-08-23** for the bounded `Dex + s002` route. Further Rin routes remain staged compatibility work, not a blocker for validating Hotel/Guest independence.
