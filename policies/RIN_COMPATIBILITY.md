@@ -126,7 +126,7 @@ Evidence:
 - the worker runs with `--sandbox read-only --ephemeral --disable multi_agent`;
 - Staff home, mailbox/shared context, and the bound Project may be readable, but the Codex read-only sandbox keeps both the workdir and every `--add-dir` non-writable;
 - `send.ps1` rejects read-only envelopes that request host `checks`, `expects`, or native subagents; `rin.ps1` independently rejects forged envelopes carrying checks/expects before any host command or wake;
-- hard read-only wakes are serialized so Rin can own return transport; the worker cannot write/send a mailbox handoff itself, and Rin converts the completed stdout transcript into a bounded return envelope;
+- hard read-only wakes are serialized so Rin can own return transport; the worker cannot write/send a mailbox handoff itself, and Rin stores the completed stdout transcript only as non-executable `for-owner/<project>/READONLY_RESULT_*.md` data — never as a routable inbox envelope;
 - a real `Dex + s002` acceptance mission `rin-hard-readonly-s002-20260823` read standalone `CURRENT_STATE.md` (`State: ACTIVE`) and deliberately attempted sentinel writes in the standalone Project, clean Dex Staff home, and isolated mailbox; all three writes were denied and all three sentinel paths remained absent;
 - the Rin self-test, full router harness, read-only guard suite, architecture/provider/v2/autostop/parallel suites all passed after hardening.
 
