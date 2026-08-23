@@ -118,6 +118,20 @@ Evidence:
 - live `config.json` now cuts over only `projects.s002` and the Dex Staff home/wake adapter; rollback copy: `MCP/Rin/_archive/config.pre-s002-dex-clean-cutover-20260823-222604.json`;
 - `rin.ps1 -SelfTest` passed after the live config edit, and the pre-existing production `AITrade` inbox/processing counts were unchanged.
 
+### Hard read-only enforcement
+
+`permission_profile: read-only` is now a runtime security boundary, not a prompt-only convention:
+
+- only the Codex runtime is accepted for hard read-only wakes; unsupported runtimes fail closed;
+- the worker runs with `--sandbox read-only --ephemeral --disable multi_agent`;
+- Staff home, mailbox/shared context, and the bound Project may be readable, but the Codex read-only sandbox keeps both the workdir and every `--add-dir` non-writable;
+- `send.ps1` rejects read-only envelopes that request host `checks`, `expects`, or native subagents; `rin.ps1` independently rejects forged envelopes carrying checks/expects before any host command or wake;
+- hard read-only wakes are serialized so Rin can own return transport; the worker cannot write/send a mailbox handoff itself, and Rin converts the completed stdout transcript into a bounded return envelope;
+- a real `Dex + s002` acceptance mission `rin-hard-readonly-s002-20260823` read standalone `CURRENT_STATE.md` (`State: ACTIVE`) and deliberately attempted sentinel writes in the standalone Project, clean Dex Staff home, and isolated mailbox; all three writes were denied and all three sentinel paths remained absent;
+- the Rin self-test, full router harness, read-only guard suite, architecture/provider/v2/autostop/parallel suites all passed after hardening.
+
+`mission-full` remains the explicit writable execution profile. Do not describe a mission as mechanically read-only unless it carries `permission_profile: read-only` and passes this hard path.
+
 Compatibility debt intentionally remains local: Rin's global `base`, `shared`, other Staff homes, and other project mappings still use legacy `AI_Project` locations until each route is independently verified. This is not canonical Team/Project truth.
 
 ## Exit gate for Phase 6

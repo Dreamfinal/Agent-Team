@@ -14,7 +14,11 @@ Hotel Guests must not require Team Repo, permanent staff memory, the whole proje
 
 ## Runtime boundary
 
-Project truth must remain independent from ChatGPT, Codex, and Rin.
+Project truth must remain independent from ChatGPT, Codex, Rin, Serena, and other local tooling.
+
+## Local tooling metadata
+
+Tool-created workspace metadata such as `.serena/` is local/noncanonical state. Project Repos should ignore it rather than treating Serena configuration, caches, or memories as Project truth. A developer may also use a global Git exclude for local tooling metadata, but repository-level ignores should keep fresh clones clean without requiring one machine's global Git configuration.
 
 ## Durable state principle
 
