@@ -2,7 +2,7 @@
 
 Before implementation work, determine the execution mode.
 
-If the owner already selected a mode, use it. If no mode was selected and multiple modes are suitable, ask the owner before execution.
+The owner's default is **1. Direct Agent**. Use it unless the owner explicitly selects Codex Native, Rin, or Hotel for the task. A mode change affects execution transport, not Staff identity or Project binding.
 
 Project binding is independent from mode: resolve the selected project through `PROJECT_BINDINGS.md`, then load project truth through `PROJECT_STATE_PROTOCOL.md`.
 

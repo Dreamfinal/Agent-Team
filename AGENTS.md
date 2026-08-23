@@ -6,16 +6,19 @@ This repository is the canonical home of permanent AI staff identities, stable c
 
 1. Read `USER.md`.
 2. Read `TEAM.md`.
-3. Select the permanent Staff actor requested by the owner.
+3. Select the permanent Staff actor requested by the owner. `/a <staff>` is the canonical Staff-binding command.
 4. Load `agents/<staff-id>/AGENTS.md` and only the identity/memory/skills it references.
 5. Bind a Project Repo separately. Project state must never be inferred from this Team Repo.
-6. Before implementation work, determine the execution mode. If the owner already specified one, use it. If not and multiple modes are suitable, ask before execution.
+6. Staff binding and Project binding are independent and may arrive in either order.
+7. Direct Agent is the owner's default execution mode unless the owner explicitly selects Codex Native, Rin, or Hotel for the task.
 
-## Project commands
+## Session commands
 
-- /p <project> loads a bound Project Repo via skills/project-load/SKILL.md.
-- /s [project] saves verified canonical state via skills/project-save/SKILL.md.
-- Both commands use CURRENT_STATE.md; migrated projects must not create new STATUS.md files.
+- `/a <staff>` binds a permanent Staff identity via `skills/staff-load/SKILL.md` without changing the active Project/worktree.
+- `/p <project>` loads a bound Project Repo via `skills/project-load/SKILL.md` without changing the acting Staff.
+- `/s [project]` saves verified canonical state via `skills/project-save/SKILL.md`.
+- `/a` and `/p` are orthogonal and may be combined in one message, for example `/a dex /p s002`.
+- `/p` and `/s` use `CURRENT_STATE.md`; migrated projects must not create new `STATUS.md` files.
 
 ## Supported execution modes
 

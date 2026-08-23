@@ -19,4 +19,4 @@ This repository separates permanent Staff identity from Project truth and runtim
 - Codex session scratch
 - runtime caches or project backups
 
-Migration status: Phase 1 clean Team Repo complete; Phase 2 clean Staff homes complete; Phase 3 provider-neutral skill system complete. Phase 4 Project classification/migration is the next gate.
+Architecture migration closed on 2026-08-24. Normal sessions bind **Staff** and **Project** independently: `/a <staff>` selects the permanent Staff actor, `/p <project>` selects the standalone Project Repo, and Direct Agent is the default execution mode unless the owner explicitly chooses another mode.
