@@ -13,7 +13,7 @@ description: Bind a permanent Staff identity to the current session without chan
 4. Load only the Staff identity/memory/skill files referenced by that Staff bootstrap (normally `SOUL.md`, `MEMORY.md`, `SKILLS.md`, plus explicitly referenced supporting files).
 5. Keep any already-bound Project Repo active. Do not `cd` into Agent-Team and do not treat the Staff home as a project workspace.
 6. If no Project is bound yet, Staff selection is still valid; wait for `/p <project>` or an explicit project/work request.
-7. A later `/a <other-staff>` replaces the acting Staff identity but preserves the Project binding unless the owner also changes it.
+7. In ChatGPT, prefer selecting one Staff actor at the start of a new chat. Previously loaded Staff context cannot be physically removed from that chat's context window. A later `/a <other-staff>` is therefore an intentional handoff, not a clean identity reset; for strict Staff isolation, start a new chat and select the new Staff there. In project-first runtimes such as Codex, a later `/a <other-staff>` may replace the acting Staff while preserving the Project binding.
 8. Temporary Codex helpers and Hotel Guests are not permanent Staff and are never selected through `/a`.
 9. If Agent-Team cannot be resolved from the current environment, fail clearly instead of inventing a Staff identity.
 

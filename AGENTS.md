@@ -4,6 +4,8 @@ This repository is the canonical home of permanent AI staff identities, stable c
 
 ## Session bootstrap
 
+For ChatGPT, use `CHATGPT_BOOTSTRAP.md`: each persistent ChatGPT Project should bind one Staff actor + one code Project Repo so Project instructions/memory cannot mix Staff or project context across chats.
+
 1. Read `USER.md`.
 2. Read `TEAM.md`.
 3. Select the permanent Staff actor requested by the owner. `/a <staff>` is the canonical Staff-binding command.
