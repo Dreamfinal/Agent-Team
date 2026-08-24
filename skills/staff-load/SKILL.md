@@ -22,7 +22,7 @@ description: Bind a permanent Staff identity to the current session without chan
 When the runtime starts inside a Project Repo (for example Codex), resolve the Team Repo in this order:
 
 1. explicit `AGENT_TEAM_HOME`, if configured;
-2. `../../Agent-Team` relative to the standard `Documents/Projects/<project>` checkout layout;
+2. `../../Agent-Team` relative to the standard `Documents/AI_Workspace/Projects/<project>` checkout layout;
 3. an already-authorized local Agent-Team checkout discovered by the runtime.
 
 After resolving it, execute this skill while keeping the Project Repo as the working repository.

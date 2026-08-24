@@ -109,8 +109,8 @@ The first live-compatible route is `Dex + s002`.
 
 Evidence:
 
-- canonical Staff home: `C:\Users\Topkisser\Documents\Agent-Team\agents\dex`;
-- canonical Project Repo: `C:\Users\Topkisser\Documents\Projects\s002`;
+- canonical Staff home: `C:\Users\Topkisser\Documents\AI_Workspace\Agent-Team\agents\dex`;
+- canonical Project Repo: `C:\Users\Topkisser\Documents\AI_Workspace\Projects\s002`;
 - real `rin.ps1` + real Codex wake completed through an isolated scratch mailbox with `dry_run=false`;
 - Dex loaded the clean Staff bootstrap and standalone `s002/CURRENT_STATE.md` (`State: ACTIVE`), without using legacy project state as truth;
 - a sibling-path write probe outside the computed `scope_adddirs` was denied by the workspace sandbox;
