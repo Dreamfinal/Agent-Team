@@ -1,10 +1,10 @@
 # Execution Modes
 
-Before implementation work, determine the execution mode.
+Before implementation work, determine the execution mode. Session-state semantics come from `../BOOTSTRAP.md`.
 
-The owner's default is **1. Direct Agent**. Here `Agent` means the current direct actor: by default this may be `BASE_MODEL` with no permanent Staff context; `/a <staff>` optionally overlays a permanent Staff identity. Use Mode 1 unless the owner explicitly selects Codex Native, Rin, or Hotel. A mode change affects execution transport, not Project binding and does not require Staff selection.
+The owner's default is **1. Direct Agent**. Here `Agent` means the current `ACTIVE_ACTOR`: this may be `BASE_MODEL` or an explicitly selected permanent Staff actor. Use Mode 1 unless the owner explicitly selects Codex Native, Rin, or Hotel. A mode transition changes `ACTIVE_EXECUTION_MODE` only; it must preserve both `ACTIVE_ACTOR` and `ACTIVE_PROJECT`.
 
-Project binding is independent from mode: resolve the selected project through `PROJECT_BINDINGS.md`, then load project truth through `PROJECT_STATE_PROTOCOL.md`.
+Project binding and actor selection are independent from mode: resolve Projects through `PROJECT_BINDINGS.md` + `PROJECT_STATE_PROTOCOL.md`, and Staff through `skills/staff-load/SKILL.md`; changing one axis must not silently reset the others.
 
 ## 1. Direct Agent
 

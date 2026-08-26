@@ -1,6 +1,6 @@
 # Project State Protocol
 
-Provider-neutral protocol for loading and saving canonical Project Repo state.
+Provider-neutral protocol for loading and saving canonical Project Repo state. Session-state transitions are governed by `../BOOTSTRAP.md`; this protocol must not change `ACTIVE_ACTOR` or execution mode unless the owner separately requests that change.
 
 ## Canonical files
 
@@ -29,13 +29,15 @@ Project name/alias → repository resolution is routing metadata owned by `PROJE
 6. Read `DECISION_LOG.md` active decisions only unless history is required.
 7. Read `DESIGN_SPEC.md` and `ROADMAP.md` as needed for the current assignment.
 8. Read only files explicitly named by current state/resume point or current assignment.
-9. Bind this exact Project Repo as the active project for the session.
+9. Bind this exact Project Repo as `ACTIVE_PROJECT` for the session while preserving `ACTIVE_ACTOR` and `ACTIVE_EXECUTION_MODE` exactly as-is.
 10. Report current state, active work, blockers/gates, next action, and binding decisions.
 11. Loading alone performs no implementation or project-state mutation.
 
 Do not scan the entire repository by default.
 
 ## `/s [project]` — save
+
+Saving Project state must preserve `ACTIVE_ACTOR`, `ACTIVE_PROJECT` binding semantics, and `ACTIVE_EXECUTION_MODE`; `/s` is not an actor or mode transition.
 
 1. Use the active bound Project Repo, or resolve the explicitly supplied project through `PROJECT_BINDINGS.md`.
 2. Re-read current source files, test/build evidence, `CURRENT_STATE.md`, and active decisions before writing.

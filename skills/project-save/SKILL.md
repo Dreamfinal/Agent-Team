@@ -5,6 +5,8 @@ description: Save verified work into a bound Project Repo canonical state. Use f
 
 # Project Save
 
+Follow `../../BOOTSTRAP.md` as the canonical session-state contract. `/s` saves Project state and must preserve `ACTIVE_ACTOR`, `ACTIVE_PROJECT`, and `ACTIVE_EXECUTION_MODE`.
+
 1. Read `../../policies/PROJECT_STATE_PROTOCOL.md`.
 2. Follow its `/s [project]` procedure exactly.
 3. Re-read current evidence and the latest state before writing.

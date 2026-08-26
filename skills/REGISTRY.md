@@ -4,9 +4,9 @@ A skill provides reusable method/capability. It does **not** expand the Staff me
 
 | Skill | Permanent Staff assignment | Notes |
 |---|---|---|
-| `staff-load` | All Staff | `/a <staff>`; bind permanent Staff identity without changing the active Project/worktree |
-| `project-load` | All Staff | `/p <project>`; bind/load Project Repo through canonical state protocol |
-| `project-save` | All Staff | `/s [project]`; save verified canonical Project Repo state |
+| `staff-load` | All Staff | `/a <staff>`; change `ACTIVE_ACTOR` while preserving Project and execution mode |
+| `project-load` | All Staff | `/p <project>`; change `ACTIVE_PROJECT` while preserving actor and execution mode |
+| `project-save` | All Staff | `/s [project]`; save verified canonical Project state without changing actor/project/mode bindings |
 | `adviser` | Rex | decision support, second opinion, end-to-end review |
 | `iterative-image-editing` | Sara, Iris | visual identity/version stability; current art pipeline encoded |
 | `playground` | Sara, Iris | interactive visual/design explorer; runtime-neutral |
