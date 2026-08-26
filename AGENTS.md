@@ -15,6 +15,7 @@ This repository is the canonical home of permanent AI staff identities, stable c
 - `/a <staff>` → `skills/staff-load/SKILL.md`; changes `ACTIVE_ACTOR` and preserves `ACTIVE_PROJECT`.
 - `/p <project>` → `skills/project-load/SKILL.md`; changes `ACTIVE_PROJECT` and preserves `ACTIVE_ACTOR`.
 - `/s [project]` → `skills/project-save/SKILL.md`; saves verified canonical Project state without changing actor or execution mode.
+- Creating/importing/registering a new canonical code Project → `skills/project-bootstrap/SKILL.md`; installs the Project→Agent-Team bridge without binding permanent Staff.
 - `/a` and `/p` are orthogonal and may be combined in either order.
 - A clean `BASE_MODEL` reset in ChatGPT requires a New chat after Staff identity content has been loaded.
 - `/p` and `/s` use `CURRENT_STATE.md`; migrated projects must not create new `STATUS.md` files.

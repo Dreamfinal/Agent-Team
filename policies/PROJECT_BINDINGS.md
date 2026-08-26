@@ -23,6 +23,7 @@ A missing/ambiguous binding is a routing question, not permission to guess a rep
 | `wm` | `Wildermyth`, `wildermyth_mod_thai` | ACTIVE | `Dreamfinal/wildermyth_mod_thai` | `Documents/AI_Workspace/Projects/wm` |
 | `Dragoon-TH` | `dragoon-th`, `Dragoon TH` | ACTIVE | `Dreamfinal/Dragoon-TH` | `Documents/AI_Workspace/Projects/Dragoon-TH` |
 | `MiroFish-lab` | `mirofish`, `MiroFish` | ACTIVE | `Dreamfinal/MiroFish-lab` | `Documents/AI_Workspace/Projects/MiroFish-lab` |
+| `Rex Desktop Bridge` | `Rex-Desktop-Bridge`, `Rex Desktop` | ACTIVE | `Dreamfinal/Rex-Desktop-Bridge` | `Documents/AI_Workspace/Projects/Rex Desktop Bridge` |
 
 ## Paused projects
 

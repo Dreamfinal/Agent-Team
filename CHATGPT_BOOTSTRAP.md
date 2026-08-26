@@ -29,6 +29,10 @@ CANONICAL_AGENT_TEAM: C:\Users\Topkisser\Documents\AI_Workspace\Agent-Team
 
 Do not bind a permanent Staff identity in normal code Project Instructions. Staff remains an explicit session overlay unless the current entry context is intentionally Staff-first.
 
+## New Project bootstrap
+
+When a new canonical code Project is created/imported/registered, execute `skills/project-bootstrap/SKILL.md`. The Project Repo should carry the standard Project→Agent-Team bridge from `templates/PROJECT_AGENT_TEAM_BRIDGE.md` so `/a <staff>` remains portable across runtimes and machines. Owner-machine Codex may also provide a global bridge, but that adapter does not replace the repo-local contract.
+
 ## ChatGPT context limitation
 
 Once permanent Staff identity content has been loaded into a conversation, it cannot be physically removed from that conversation context. A later `/a <other-staff>` is an intentional handoff; a truly clean `BASE_MODEL` context requires a New chat without an explicit Staff actor.

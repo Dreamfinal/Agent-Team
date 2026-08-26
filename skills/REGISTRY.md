@@ -7,6 +7,7 @@ A skill provides reusable method/capability. It does **not** expand the Staff me
 | `staff-load` | All Staff | `/a <staff>`; change `ACTIVE_ACTOR` while preserving Project and execution mode |
 | `project-load` | All Staff | `/p <project>`; change `ACTIVE_PROJECT` while preserving actor and execution mode |
 | `project-save` | All Staff | `/s [project]`; save verified canonical Project state without changing actor/project/mode bindings |
+| `project-bootstrap` | All Staff | create/import/register canonical Project Repo; install Project→Agent-Team bridge and binding metadata idempotently |
 | `adviser` | Rex | decision support, second opinion, end-to-end review |
 | `iterative-image-editing` | Sara, Iris | visual identity/version stability; current art pipeline encoded |
 | `playground` | Sara, Iris | interactive visual/design explorer; runtime-neutral |
@@ -19,7 +20,7 @@ A skill provides reusable method/capability. It does **not** expand the Staff me
 ## Rules
 
 - Canonical payload: `skills/<skill-id>/SKILL.md`.
-- `staff-load` / `project-load` / `project-save` are Team-level commands available through root `AGENTS.md`; Staff indexes may also reference them for discoverability.
+- `staff-load` / `project-load` / `project-save` / `project-bootstrap` are Team-level workflows available through root `AGENTS.md`; Staff indexes may also reference them for discoverability.
 - `/a` changes the acting permanent Staff only; `/p` changes the bound Project only. Neither command silently changes the other binding.
 - Supporting `scripts/`, `references/`, `assets/`, `templates/`, examples, and licenses may live beside `SKILL.md`.
 - `.claude/`, `.agents/`, Codex-global, or other provider layouts are adapters/reference copies, never canonical truth.
